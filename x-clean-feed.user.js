@@ -2,10 +2,12 @@
 // @name         X Clean Feed — 去除 X/Twitter 推广推文
 // @name:en      X Clean Feed — Remove promoted posts on X
 // @namespace    https://greasyfork.org/users/1113435
-// @version      1.0.0
+// @version      1.0.1
 // @description  在 X 的 GraphQL 响应里直接删除 promoted 条目，而不是用 CSS 隐藏，因此不会留下空白占位；适配 Edge/Chrome 等只支持 MV3 扩展的浏览器。
 // @description:en  Removes promoted entries from X's GraphQL timeline responses instead of hiding them with CSS, so no blank gaps are left behind. Works in MV3-only browsers such as Edge and Chrome.
 // @author       越描越黑
+// @homepageURL  https://github.com/NEO-CC-OSS/x-clean-feed
+// @supportURL   https://github.com/NEO-CC-OSS/x-clean-feed/issues
 // @license      MIT
 // @match        https://x.com/*
 // @match        https://twitter.com/*
